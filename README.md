@@ -10,7 +10,7 @@ A Streamlit chatbot that classifies user messages into intents (greeting, goodby
 - Tokenization: NLTK
 
 ```bash
-pip install streamlit nltk scikit-learn
+pip install -r requirements.txt
 streamlit run Chatbot.py
 ```
 
